@@ -124,6 +124,7 @@ Requirements → wireframes → build → UAT → production. I own delivery end
 
 | Project | What it is |
 |---|---|
+| 📝 [**smart_setter**](https://github.com/sanskarmk/smart_setter) | Question-paper generator: tagged question bank, per-course blueprints, one-click randomised 70-mark papers. PHP 8 + PDO, SQLite or PostgreSQL, with tests and CI |
 | 🥗 [**NutritionTracker**](https://github.com/sanskarmk/NutritionTracker) | JavaScript nutrition tracker |
 
 **Next up, published here as each one ships:** an MCP server starter kit, a sandbox for running LLM-written Python safely, a prompt-injection lab, and an agent evaluation harness.
