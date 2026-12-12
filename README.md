@@ -17,7 +17,7 @@
 
 I build the part of AI that has to **work on a Tuesday afternoon with real customers waiting**: agent platforms, MCP servers, and document pipelines that run in production, behind SSO, with an audit trail.
 
-Almost four years at [Cognida.ai](https://cognida.ai). I'm the core architect of an internal AI workflow platform, and I also work embedded with clients as a Forward Deployed Engineer, taking things from a whiteboard sketch through security review to live operations. I'm now deepening the theory with an **M.Tech in AI & ML at BITS Pilani**.
+Almost four years at [Cognida.ai](https://cognida.ai). I'm the core architect of an AI workflow platform, and I also work as a Forward Deployed Engineer, taking things from a whiteboard sketch through security review to live operations. I'm now deepening the theory with an **M.Tech in AI & ML at BITS Pilani**.
 
 > Most of my work ships inside company repos, so this profile is thin on commits and heavy on production. The projects below are the public side of that work.
 
@@ -54,7 +54,7 @@ OCR, OpenCV, ML extraction, RAG over contracts, knowledge-graph ingestion into N
 
 **🛡️ Security for AI systems**
 
-Prompt-injection threat modeling, RestrictedPython sandboxes, secrets in Key Vault, VAPT remediation, Entra ID / Okta / Keycloak SSO and RBAC.
+Prompt-injection threat modeling, RestrictedPython sandboxes, secrets in Key Vault, security remediation, Entra ID / Okta / Keycloak SSO and RBAC.
 
 </td>
 <td valign="top">
@@ -68,7 +68,7 @@ Django + React/TypeScript backends, PostgreSQL schema design, Redis queues, Dock
 
 **🤝 Forward deployed work**
 
-Requirements → wireframes → build → UAT → production, across semiconductors, healthcare, logistics, finance, and manufacturing.
+Requirements → wireframes → build → UAT → production. I own delivery end to end, from the first conversation to the on-call rotation.
 
 </td>
 </tr>
@@ -78,15 +78,15 @@ Requirements → wireframes → build → UAT → production, across semiconduct
 
 ### 📊 Production in numbers
 
-| **44** | **190+** | **20 / 20** | **~4,350** | **98.5%** |
-|:---:|:---:|:---:|:---:|:---:|
-| MCP servers built with a 4-dev team | PRs authored across 7 repos | VAPT findings remediated on one platform | documents a month automated in one deployment | automated match rate on questionnaire processing |
+| **44** | **190+** | **~4,350** | **98.5%** |
+|:---:|:---:|:---:|:---:|
+| MCP servers built with a 4-dev team | PRs authored across 7 repos | documents processed automatically every month | automated match rate on documents |
 
 ---
 
 ### 🔭 Right now
 
-- 🧠 Building an **agent that drafts customer emails** for a semiconductor client: LangGraph on AWS EKS, a read-only MCP server for business data, Okta SSO, and a human who reviews and sends every message
+- 🧠 Building an **agent that drafts customer emails**: LangGraph on AWS EKS, a read-only MCP server for business data, Okta SSO, and a human who reviews and sends every message
 - ⚙️ Evolving **ZunoFlow**: sandboxed custom nodes, subflows, approvals over email, Neo4j knowledge-graph ingestion, Claude API integration
 - 🎓 **M.Tech AI & ML** at BITS Pilani, currently into NLP, computer vision and reinforcement learning
 - 🧪 Exploring **evaluation layers for agents** and local LLM observability
@@ -122,7 +122,7 @@ Requirements → wireframes → build → UAT → production, across semiconduct
 
 ### 📌 Open source & side projects
 
-<!-- Replace these with your real pinned repos as you publish them -->
+<!-- Replace the "coming soon" rows with real repos as you publish them -->
 
 | Project | What it is |
 |---|---|
@@ -130,7 +130,20 @@ Requirements → wireframes → build → UAT → production, across semiconduct
 | 🛡️ **agent-sandbox** *(coming soon)* | Safe execution of LLM-written Python, with import allow-lists and dunder blocking |
 | 🧾 **check-ocr-x9** *(coming soon)* | Check-image OCR to X9/ICL file generation, with synthetic data |
 | 🥗 [**NutritionTracker**](https://github.com/sanskarmk/NutritionTracker) | JavaScript nutrition tracker |
-| 🗣️ [**NLP_Midsem**](https://github.com/sanskarmk/NLP_Midsem) · [**Study-DRL**](https://github.com/sanskarmk/Study-DRL) | Study material from my M.Tech coursework |
+
+---
+
+### 🎓 Study repos (M.Tech AI & ML, BITS Pilani)
+
+Notes, experiments and assignments from my coursework.
+
+| Area | Repos |
+|---|---|
+| **Natural language processing** | [NLP_Midsem](https://github.com/sanskarmk/NLP_Midsem) · [NLP_Midsem2](https://github.com/sanskarmk/NLP_Midsem2) · [NLP_Midsem3](https://github.com/sanskarmk/NLP_Midsem3) · NLPApplications *(private)* |
+| **Reinforcement learning** | [Study-DRL](https://github.com/sanskarmk/Study-DRL) |
+| **Computer vision** | [CV_Midsem](https://github.com/sanskarmk/CV_Midsem) |
+| **Other mid-semester prep** | [ACI_Midsem](https://github.com/sanskarmk/ACI_Midsem) · [Sem2](https://github.com/sanskarmk/Sem2) |
+| **LLMs, audio & machine learning** | LLMForGenAI *(private)* · AudioAnalysis *(private)* · MIR *(private)* · MachineLearning_Assignment2 *(private)* · MLA_SEM4 *(private)* |
 
 ---
 
