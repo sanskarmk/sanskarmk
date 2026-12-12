@@ -112,7 +112,7 @@ Requirements → wireframes → build → UAT → production. I own delivery end
 
 ### 🏅 Certifications
 
-[![Claude Certified Architect](https://img.shields.io/badge/Claude_Certified_Architect-Foundations-d97757?style=flat-square&logo=anthropic&logoColor=white)](https://linkedin.com/in/sanskarmk)
+![Claude Certified Architect](https://img.shields.io/badge/Claude_Certified_Architect-Foundations-d97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Building with the Claude API](https://img.shields.io/badge/Anthropic-Building_with_the_Claude_API-d97757?style=flat-square)
 ![Intro to MCP](https://img.shields.io/badge/Anthropic-Intro_to_MCP-d97757?style=flat-square)
 ![Intro to Agent Skills](https://img.shields.io/badge/Anthropic-Intro_to_Agent_Skills-d97757?style=flat-square)
@@ -122,28 +122,24 @@ Requirements → wireframes → build → UAT → production. I own delivery end
 
 ### 📌 Open source & side projects
 
-<!-- Replace the "coming soon" rows with real repos as you publish them -->
-
 | Project | What it is |
 |---|---|
-| 🔧 **mcp-starter-kit** *(coming soon)* | Production-grade template for MCP servers: auth, retries, logging, tests |
-| 🛡️ **agent-sandbox** *(coming soon)* | Safe execution of LLM-written Python, with import allow-lists and dunder blocking |
-| 🧾 **check-ocr-x9** *(coming soon)* | Check-image OCR to X9/ICL file generation, with synthetic data |
 | 🥗 [**NutritionTracker**](https://github.com/sanskarmk/NutritionTracker) | JavaScript nutrition tracker |
+
+**Next up, published here as each one ships:** an MCP server starter kit, a sandbox for running LLM-written Python safely, a prompt-injection lab, and an agent evaluation harness.
 
 ---
 
 ### 🎓 Study repos (M.Tech AI & ML, BITS Pilani)
 
-Notes, experiments and assignments from my coursework.
+Notes and experiments from my coursework.
 
 | Area | Repos |
 |---|---|
-| **Natural language processing** | [NLP_Midsem](https://github.com/sanskarmk/NLP_Midsem) · [NLP_Midsem2](https://github.com/sanskarmk/NLP_Midsem2) · [NLP_Midsem3](https://github.com/sanskarmk/NLP_Midsem3) · NLPApplications *(private)* |
+| **Natural language processing** | [NLP_Midsem](https://github.com/sanskarmk/NLP_Midsem) · [NLP_Midsem2](https://github.com/sanskarmk/NLP_Midsem2) · [NLP_Midsem3](https://github.com/sanskarmk/NLP_Midsem3) |
 | **Reinforcement learning** | [Study-DRL](https://github.com/sanskarmk/Study-DRL) |
 | **Computer vision** | [CV_Midsem](https://github.com/sanskarmk/CV_Midsem) |
 | **Other mid-semester prep** | [ACI_Midsem](https://github.com/sanskarmk/ACI_Midsem) · [Sem2](https://github.com/sanskarmk/Sem2) |
-| **LLMs, audio & machine learning** | LLMForGenAI *(private)* · AudioAnalysis *(private)* · MIR *(private)* · MachineLearning_Assignment2 *(private)* · MLA_SEM4 *(private)* |
 
 ---
 
