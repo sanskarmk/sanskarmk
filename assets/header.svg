@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Sanskar Khandelwal — Technical Lead, AI Platform and Forward Deployed Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#101a38"/>
+      <stop offset="1" stop-color="#0f3a4a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c9cff"/>
+      <stop offset="1" stop-color="#2de2c4"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <style>
+      .name{font:800 64px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#fff;letter-spacing:-1.5px}
+      .role{font:500 22px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#b9c4e4}
+      .mono{font:500 20px 'SF Mono',Menlo,Consolas,monospace;fill:#2de2c4}
+      .dim{fill:#7c9cff}
+      .l{opacity:0;animation:cycle 12s infinite}
+      .l2{animation-delay:4s}
+      .l3{animation-delay:8s}
+      @keyframes cycle{0%{opacity:0}4%{opacity:1}29%{opacity:1}33%{opacity:0}100%{opacity:0}}
+      .cursor{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .node{animation:pulse 3s ease-in-out infinite}
+      .n2{animation-delay:.8s}.n3{animation-delay:1.6s}.n4{animation-delay:2.2s}
+      @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+    </style>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+
+  <!-- agent graph motif -->
+  <g stroke="url(#accent)" stroke-width="1.5" stroke-opacity="0.55" fill="none">
+    <path d="M900 70 L1010 130 L1120 90"/>
+    <path d="M1010 130 L960 230 L1090 245"/>
+    <path d="M900 70 L960 230"/>
+    <path d="M1120 90 L1090 245"/>
+  </g>
+  <g fill="url(#accent)">
+    <circle class="node" cx="900" cy="70" r="7"/>
+    <circle class="node n2" cx="1010" cy="130" r="10"/>
+    <circle class="node n3" cx="1120" cy="90" r="6"/>
+    <circle class="node n4" cx="960" cy="230" r="8"/>
+    <circle class="node n2" cx="1090" cy="245" r="6"/>
+  </g>
+
+  <rect x="60" y="62" width="64" height="5" rx="2.5" fill="url(#accent)"/>
+  <text class="name" x="58" y="140">Sanskar Khandelwal</text>
+  <text class="role" x="60" y="182">Technical Lead · AI Platform &amp; Forward Deployed Engineer</text>
+
+  <g>
+    <text class="mono l" x="60" y="244"><tspan class="dim">$</tspan> shipping agentic systems to production<tspan class="cursor">▍</tspan></text>
+    <text class="mono l l2" x="60" y="244"><tspan class="dim">$</tspan> building MCP servers &amp; document AI pipelines<tspan class="cursor">▍</tspan></text>
+    <text class="mono l l3" x="60" y="244"><tspan class="dim">$</tspan> securing what LLMs are allowed to touch<tspan class="cursor">▍</tspan></text>
+  </g>
+</svg>
